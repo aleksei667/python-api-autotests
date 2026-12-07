@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# IDE и редакторы
+.idea/
+.vscode/
+
+# Виртуальное окружение
+venv/
+.env
